@@ -51,6 +51,7 @@ func (c *Config) SetUser(name string) error {
 
 }
 
+// Read() creates config and reads and unmarshals the json file into it
 func Read() (Config, error) {
 	path, err := getConfigFilePath()
 	if err != nil {
